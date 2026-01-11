@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Sun Jan 11 04:09:35 2026
-
-"""
-
 # 📊 HR Analytics: Employee Attrition Prediction
 
 This project focuses on predicting employee attrition risk by integrating **5 years of operational field experience** with **Data Science** methodologies. The primary goal is to provide actionable business insights rather than just achieving high technical scores.
@@ -39,4 +33,5 @@ The most critical part of this project was the shift from "Accuracy" to "Busines
 Based on the data-driven findings, the organization should:
 * Expand shuttle services to mitigate commute fatigue.
 * Enhance office ergonomics to boost environmental satisfaction.
+
 * Implement social engagement activities to strengthen workplace bonds.
